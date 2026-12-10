@@ -41,3 +41,5 @@ if test -z "$url"
     echo "No URL entered"
     exit
 end
+
+set short (curl -s --get --data-urlencode "format=simple" --data-urlencode "url=$url" "https://is.gd/create.php")
