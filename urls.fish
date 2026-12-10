@@ -43,3 +43,10 @@ if test -z "$url"
 end
 
 set short (curl -s --get --data-urlencode "format=simple" --data-urlencode "url=$url" "https://is.gd/create.php")
+
+if test -z "$short"
+echo "Error shortening URL"
+exit
+end
+
+echo "Shortened URL: $short"
