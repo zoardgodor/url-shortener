@@ -70,5 +70,7 @@ Arch
 sudo pacman -S qrencode
 ```
 
+The .png file containing the QR code is saved to the location where the script is run.
+
 ## About:
 This script is written by Zoárd Gódor
